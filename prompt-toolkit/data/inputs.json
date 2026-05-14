@@ -1,0 +1,24 @@
+{
+  "classificacao_sentimento": [
+    {"input": "Produto excelente, chegou antes do prazo e embalagem impecável!", "esperado": "POSITIVO"},
+    {"input": "Veio com defeito, o suporte demorou 10 dias para responder e não resolveu nada.", "esperado": "NEGATIVO"},
+    {"input": "Preço bom mas a qualidade do material deixa a desejar.", "esperado": "MISTO"},
+    {"input": "Entrega dentro do prazo. Produto conforme descrito.", "esperado": "NEUTRO"},
+    {"input": "Adorei o produto, mas o frete foi absurdamente caro.", "esperado": "MISTO"},
+    {"input": "Horrível. Chegou errado e a loja não quis trocar.", "esperado": "NEGATIVO"}
+  ],
+  "extracao_dados": [
+    {"input": "Notebook Dell Inspiron de R$3.500 com pixels mortos na tela.", "esperado": {"produto": "Notebook Dell Inspiron", "preco": "R$3.500", "defeito": "pixels mortos"}},
+    {"input": "Comprei um tênis Nike Air Max por 280 reais, veio sem o cadarço esquerdo.", "esperado": {"produto": "Tênis Nike Air Max", "preco": "R$280", "defeito": "sem cadarço"}},
+    {"input": "Smartphone Samsung Galaxy S23 ótimo, nenhum problema.", "esperado": {"produto": "Smartphone Samsung Galaxy S23", "preco": null, "defeito": null}},
+    {"input": "TV LG 55 polegadas por R$2.800, controle remoto parou de funcionar no segundo dia.", "esperado": {"produto": "TV LG 55 polegadas", "preco": "R$2.800", "defeito": "controle remoto defeituoso"}},
+    {"input": "Fone Bluetooth JBL Tune 510 por R$199. Excelente custo-benefício.", "esperado": {"produto": "Fone Bluetooth JBL Tune 510", "preco": "R$199", "defeito": null}}
+  ],
+  "sumarizacao": [
+    {"input": "Comprei o aspirador Philips PowerPro. A sucção é incrível e o filtro HEPA faz diferença para quem tem alergia. Porém o cabo é curto demais para casas grandes e o reservatório entope rápido.", "esperado": "POSITIVO: sucção e filtro HEPA"},
+    {"input": "Tênis Adidas Ultraboost muito confortável para corrida longa. Amortecimento excelente. Único problema: solado desgastou rápido, menos de 3 meses de uso.", "esperado": "POSITIVO: conforto"},
+    {"input": "Cafeteira Nespresso Vertuo perfeita para café expresso em casa. Design elegante. O custo das cápsulas é alto no longo prazo.", "esperado": "POSITIVO: qualidade do café"},
+    {"input": "Mochila Samsonite para notebook de 15. Material resistente e muitos compartimentos. Alça de ombro soltou depois de 1 mês.", "esperado": "POSITIVO: resistência"},
+    {"input": "Panela elétrica Mondial 5L boa para família. Cozinha bem o arroz. Mas a tampa trava mal e solta vapor em excesso.", "esperado": "POSITIVO: funcionalidade"}
+  ]
+}

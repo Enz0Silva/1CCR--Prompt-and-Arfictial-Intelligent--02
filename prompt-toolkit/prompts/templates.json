@@ -1,0 +1,20 @@
+{
+  "classificacao_sentimento": {
+    "zero_shot":  "## Instrução\n{instrucao}\n\n## Contexto\nDomínio: e-commerce brasileiro.\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "few_shot":   "## Instrução\n{instrucao}\n\n## Exemplos\n{exemplos}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "cot":        "## Instrução\n{instrucao}\n\n## Raciocínio\n{passos}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "role":       "System: {system}\n\nUser:\n## Instrução\n{instrucao}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}"
+  },
+  "extracao_dados": {
+    "zero_shot":  "## Instrução\n{instrucao}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "few_shot":   "## Instrução\n{instrucao}\n\n## Exemplos\n{exemplos}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "cot":        "## Instrução\n{instrucao}\n\n## Raciocínio\n{passos}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "role":       "System: {system}\n\nUser:\n## Instrução\n{instrucao}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}"
+  },
+  "sumarizacao": {
+    "zero_shot":  "## Instrução\n{instrucao}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "few_shot":   "## Instrução\n{instrucao}\n\n## Exemplos\n{exemplos}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "cot":        "## Instrução\n{instrucao}\n\n## Raciocínio\n{passos}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}",
+    "role":       "System: {system}\n\nUser:\n## Instrução\n{instrucao}\n\n## Entrada\n{input}\n\n## Formato de Saída\n{formato_output}"
+  }
+}
