@@ -9,14 +9,16 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-OLLAMA_HOST  = os.getenv("OLLAMA_HOST",  "http://localhost:11434")
+OLLAMA_HOST  = os.getenv("OLLAMA_HOST",  "https://ollama.com")
 OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "gpt-oss:120b")
+OLLAMA_API_KEY = os.getenv("OLLAMA_API_KEY")
 
 
 class LLMClient:
     def __init__(self, host: str = OLLAMA_HOST, model: str = OLLAMA_MODEL):
         self.host  = host
         self.model = model
+        self.api_key = OLLAMA_API_KEY
 
     def chat(
         self,
@@ -40,11 +42,17 @@ class LLMClient:
             "stream":  False,
         }
 
+        headers = {
+            "Authorization": f"Bearer {self.api_key}",
+            "Content-Type": "application/json"
+        }
+
         inicio = time.time()
         try:
             resp = requests.post(
                 f"{self.host}/api/chat",
                 json=payload,
+                headers=headers,
                 timeout=120,
             )
             resp.raise_for_status()
