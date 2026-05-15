@@ -1,0 +1,67 @@
+﻿tarefa,tecnica,input,esperado,resposta,acuracia,tokens_prompt,tokens_resposta,tokens_total,tempo_ms
+classificacao_sentimento,zero_shot,"Produto excelente, chegou antes do prazo e embalagem impecável!",POSITIVO,POSITIVO,1.0,101,47,148,1080
+classificacao_sentimento,zero_shot,"Veio com defeito, o suporte demorou 10 dias para responder e não resolveu nada.",NEGATIVO,NEGATIVO,1.0,107,52,159,1041
+classificacao_sentimento,zero_shot,Preço bom mas a qualidade do material deixa a desejar.,MISTO,MISTO,1.0,98,66,164,1112
+classificacao_sentimento,zero_shot,Entrega dentro do prazo. Produto conforme descrito.,NEUTRO,POSITIVO,0.0,96,49,145,1036
+classificacao_sentimento,zero_shot,"Adorei o produto, mas o frete foi absurdamente caro.",MISTO,MISTO,1.0,100,59,159,1004
+classificacao_sentimento,zero_shot,Horrível. Chegou errado e a loja não quis trocar.,NEGATIVO,NEGATIVO,1.0,102,50,152,1029
+classificacao_sentimento,few_shot,"Produto excelente, chegou antes do prazo e embalagem impecável!",POSITIVO,POSITIVO,1.0,169,42,211,1014
+classificacao_sentimento,few_shot,"Veio com defeito, o suporte demorou 10 dias para responder e não resolveu nada.",NEGATIVO,NEGATIVO,1.0,175,80,255,1331
+classificacao_sentimento,few_shot,Preço bom mas a qualidade do material deixa a desejar.,MISTO,MISTO,1.0,166,67,233,1080
+classificacao_sentimento,few_shot,Entrega dentro do prazo. Produto conforme descrito.,NEUTRO,POSITIVO,0.0,164,69,233,1331
+classificacao_sentimento,few_shot,"Adorei o produto, mas o frete foi absurdamente caro.",MISTO,MISTO,1.0,168,63,231,1453
+classificacao_sentimento,few_shot,Horrível. Chegou errado e a loja não quis trocar.,NEGATIVO,NEGATIVO,1.0,170,47,217,960
+classificacao_sentimento,chain_of_thought,"Produto excelente, chegou antes do prazo e embalagem impecável!",POSITIVO,POSITIVO,1.0,201,56,257,1273
+classificacao_sentimento,chain_of_thought,"Veio com defeito, o suporte demorou 10 dias para responder e não resolveu nada.",NEGATIVO,NEGATIVO,1.0,207,57,264,1034
+classificacao_sentimento,chain_of_thought,Preço bom mas a qualidade do material deixa a desejar.,MISTO,MISTO,1.0,198,72,270,1305
+classificacao_sentimento,chain_of_thought,Entrega dentro do prazo. Produto conforme descrito.,NEUTRO,POSITIVO,0.0,196,84,280,1334
+classificacao_sentimento,chain_of_thought,"Adorei o produto, mas o frete foi absurdamente caro.",MISTO,MISTO,1.0,200,62,262,1094
+classificacao_sentimento,chain_of_thought,Horrível. Chegou errado e a loja não quis trocar.,NEGATIVO,NEGATIVO,1.0,202,49,251,962
+classificacao_sentimento,role_prompting,"Produto excelente, chegou antes do prazo e embalagem impecável!",POSITIVO,POSITIVO,1.0,225,45,270,994
+classificacao_sentimento,role_prompting,"Veio com defeito, o suporte demorou 10 dias para responder e não resolveu nada.",NEGATIVO,NEGATIVO,1.0,231,52,283,1329
+classificacao_sentimento,role_prompting,Preço bom mas a qualidade do material deixa a desejar.,MISTO,MISTO,1.0,222,67,289,1126
+classificacao_sentimento,role_prompting,Entrega dentro do prazo. Produto conforme descrito.,NEUTRO,POSITIVO,0.0,220,51,271,1850
+classificacao_sentimento,role_prompting,"Adorei o produto, mas o frete foi absurdamente caro.",MISTO,MISTO,1.0,224,56,280,1440
+classificacao_sentimento,role_prompting,Horrível. Chegou errado e a loja não quis trocar.,NEGATIVO,NEGATIVO,1.0,226,46,272,1101
+extracao_dados,zero_shot,Notebook Dell Inspiron de R$3.500 com pixels mortos na tela.,"{'produto': 'Notebook Dell Inspiron', 'preco': 'R$3.500', 'd","{""produto"":""Notebook Dell Inspiron"",""preco"":""R$3.500"",""defeito"":""pixels mortos n",0.67,119,148,267,3336
+extracao_dados,zero_shot,"Comprei um tênis Nike Air Max por 280 reais, veio sem o cadarço esquerdo.","{'produto': 'Tênis Nike Air Max', 'preco': 'R$280', 'defeito","{""produto"": ""tênis Nike Air Max"", ""preco"": ""280"", ""defeito"": ""sem o cadarço esqu",0.33,128,164,292,2088
+extracao_dados,zero_shot,"Smartphone Samsung Galaxy S23 ótimo, nenhum problema.","{'produto': 'Smartphone Samsung Galaxy S23', 'preco': None, ","{""produto"":""Smartphone Samsung Galaxy S23"",""preco"":null,""defeito"":null}",1.0,115,121,236,1660
+extracao_dados,zero_shot,"TV LG 55 polegadas por R$2.800, controle remoto parou de funcionar no segundo di","{'produto': 'TV LG 55 polegadas', 'preco': 'R$2.800', 'defei","{""produto"":""TV LG 55 polegadas"",""preco"":""R$2.800"",""defeito"":""controle remoto par",0.67,127,186,313,2186
+extracao_dados,zero_shot,Fone Bluetooth JBL Tune 510 por R$199. Excelente custo-benefício.,"{'produto': 'Fone Bluetooth JBL Tune 510', 'preco': 'R$199',","{""produto"": ""Fone Bluetooth JBL Tune 510"", ""preco"": ""R$199"", ""defeito"": null}",1.0,122,130,252,1685
+extracao_dados,few_shot,Notebook Dell Inspiron de R$3.500 com pixels mortos na tela.,"{'produto': 'Notebook Dell Inspiron', 'preco': 'R$3.500', 'd","{""produto"": ""Notebook Dell Inspiron"", ""preco"": ""R$3.500"", ""defeito"": ""pixels mor",1.0,269,105,374,1931
+extracao_dados,few_shot,"Comprei um tênis Nike Air Max por 280 reais, veio sem o cadarço esquerdo.","{'produto': 'Tênis Nike Air Max', 'preco': 'R$280', 'defeito","{""produto"": ""Tênis Nike Air Max"", ""preco"": ""R$280"", ""defeito"": ""sem cadarço esqu",0.67,278,166,444,1940
+extracao_dados,few_shot,"Smartphone Samsung Galaxy S23 ótimo, nenhum problema.","{'produto': 'Smartphone Samsung Galaxy S23', 'preco': None, ","{""produto"": ""Smartphone Samsung Galaxy S23"", ""preco"": null, ""defeito"": null}",1.0,265,117,382,1446
+extracao_dados,few_shot,"TV LG 55 polegadas por R$2.800, controle remoto parou de funcionar no segundo di","{'produto': 'TV LG 55 polegadas', 'preco': 'R$2.800', 'defei","{""produto"": ""TV LG 55 polegadas"", ""preco"": ""R$2.800"", ""defeito"": ""controle remot",0.67,277,126,403,1417
+extracao_dados,few_shot,Fone Bluetooth JBL Tune 510 por R$199. Excelente custo-benefício.,"{'produto': 'Fone Bluetooth JBL Tune 510', 'preco': 'R$199',","{""produto"": ""Fone Bluetooth JBL Tune 510"", ""preco"": ""R$199"", ""defeito"": null}",1.0,272,154,426,2661
+extracao_dados,chain_of_thought,Notebook Dell Inspiron de R$3.500 com pixels mortos na tela.,"{'produto': 'Notebook Dell Inspiron', 'preco': 'R$3.500', 'd","{""produto"":""Notebook Dell Inspiron"",""preco"":""R$3.500"",""defeito"":""pixels mortos n",0.67,201,147,348,2146
+extracao_dados,chain_of_thought,"Comprei um tênis Nike Air Max por 280 reais, veio sem o cadarço esquerdo.","{'produto': 'Tênis Nike Air Max', 'preco': 'R$280', 'defeito","{""produto"":""tênis Nike Air Max"",""preco"":""280"",""defeito"":""veio sem o cadarço esqu",0.33,210,180,390,2380
+extracao_dados,chain_of_thought,"Smartphone Samsung Galaxy S23 ótimo, nenhum problema.","{'produto': 'Smartphone Samsung Galaxy S23', 'preco': None, ","{""produto"":""Smartphone Samsung Galaxy S23"",""preco"":null,""defeito"":null}",1.0,197,88,285,1354
+extracao_dados,chain_of_thought,"TV LG 55 polegadas por R$2.800, controle remoto parou de funcionar no segundo di","{'produto': 'TV LG 55 polegadas', 'preco': 'R$2.800', 'defei","{""produto"":""TV LG 55 polegadas"",""preco"":""R$2.800"",""defeito"":""controle remoto par",0.67,209,184,393,2155
+extracao_dados,chain_of_thought,Fone Bluetooth JBL Tune 510 por R$199. Excelente custo-benefício.,"{'produto': 'Fone Bluetooth JBL Tune 510', 'preco': 'R$199',","{""produto"":""Fone Bluetooth JBL Tune 510"",""preco"":""R$199"",""defeito"":null}",1.0,204,141,345,1781
+extracao_dados,role_prompting,Notebook Dell Inspiron de R$3.500 com pixels mortos na tela.,"{'produto': 'Notebook Dell Inspiron', 'preco': 'R$3.500', 'd","{""produto"":""Notebook Dell Inspiron"",""preco"":""R$3.500"",""defeito"":""pixels mortos n",0.67,235,144,379,1591
+extracao_dados,role_prompting,"Comprei um tênis Nike Air Max por 280 reais, veio sem o cadarço esquerdo.","{'produto': 'Tênis Nike Air Max', 'preco': 'R$280', 'defeito","{""produto"":""tênis Nike Air Max"",""preco"":""280 reais"",""defeito"":""sem o cadarço esq",0.33,244,127,371,3312
+extracao_dados,role_prompting,"Smartphone Samsung Galaxy S23 ótimo, nenhum problema.","{'produto': 'Smartphone Samsung Galaxy S23', 'preco': None, ","{""produto"":""Smartphone Samsung Galaxy S23"",""preco"":null,""defeito"":null}",1.0,231,116,347,1533
+extracao_dados,role_prompting,"TV LG 55 polegadas por R$2.800, controle remoto parou de funcionar no segundo di","{'produto': 'TV LG 55 polegadas', 'preco': 'R$2.800', 'defei","{""produto"":""TV LG 55 polegadas"",""preco"":""R$2.800"",""defeito"":""controle remoto par",0.67,243,107,350,1455
+extracao_dados,role_prompting,Fone Bluetooth JBL Tune 510 por R$199. Excelente custo-benefício.,"{'produto': 'Fone Bluetooth JBL Tune 510', 'preco': 'R$199',","{""produto"":""Fone Bluetooth JBL Tune 510"",""preco"":""R$199"",""defeito"":null}",1.0,238,104,342,1508
+sumarizacao,zero_shot,Comprei o aspirador Philips PowerPro. A sucção é incrível e o filtro HEPA faz di,POSITIVO: sucção e filtro HEPA,• POSITIVO: Sucção potente e filtro HEPA que realmente beneficia quem tem alergi,0.0,144,143,287,1648
+sumarizacao,zero_shot,Tênis Adidas Ultraboost muito confortável para corrida longa. Amortecimento exce,POSITIVO: conforto,• POSITIVO: Tênis Adidas Ultraboost oferece conforto excepcional e amortecimento,0.0,135,224,359,2655
+sumarizacao,zero_shot,Cafeteira Nespresso Vertuo perfeita para café expresso em casa. Design elegante.,POSITIVO: qualidade do café,• POSITIVO: A Cafeteira Nespresso Vertuo oferece um design elegante e prepara ca,0.0,128,181,309,1924
+sumarizacao,zero_shot,Mochila Samsonite para notebook de 15. Material resistente e muitos compartiment,POSITIVO: resistência,"• POSITIVO: Material resistente e design com múltiplos compartimentos, ideal par",0.0,128,202,330,1943
+sumarizacao,zero_shot,Panela elétrica Mondial 5L boa para família. Cozinha bem o arroz. Mas a tampa tr,POSITIVO: funcionalidade,• POSITIVO: Cozinha bem o arroz e tem capacidade adequada (5 L) para atender a u,0.0,128,219,347,2670
+sumarizacao,few_shot,Comprei o aspirador Philips PowerPro. A sucção é incrível e o filtro HEPA faz di,POSITIVO: sucção e filtro HEPA,• POSITIVO: Sucção potente e filtro HEPA que realmente ajuda quem tem alergia.  ,0.0,246,199,445,2460
+sumarizacao,few_shot,Tênis Adidas Ultraboost muito confortável para corrida longa. Amortecimento exce,POSITIVO: conforto,"• POSITIVO: Conforto superior e amortecimento excelente, ideal para corridas lon",0.0,237,141,378,1526
+sumarizacao,few_shot,Cafeteira Nespresso Vertuo perfeita para café expresso em casa. Design elegante.,POSITIVO: qualidade do café,• POSITIVO: Prepara café expresso de alta qualidade em casa e possui design eleg,0.0,230,219,449,3493
+sumarizacao,few_shot,Mochila Samsonite para notebook de 15. Material resistente e muitos compartiment,POSITIVO: resistência,"• POSITIVO: Material resistente e design com múltiplos compartimentos, ideal par",0.0,230,222,452,2846
+sumarizacao,few_shot,Panela elétrica Mondial 5L boa para família. Cozinha bem o arroz. Mas a tampa tr,POSITIVO: funcionalidade,• POSITIVO: Capacidade de 5 L adequada para família e excelente desempenho ao co,0.0,230,214,444,2603
+sumarizacao,chain_of_thought,Comprei o aspirador Philips PowerPro. A sucção é incrível e o filtro HEPA faz di,POSITIVO: sucção e filtro HEPA,• POSITIVO: A sucção potente combinada com o filtro HEPA oferece excelente desem,0.0,231,274,505,3079
+sumarizacao,chain_of_thought,Tênis Adidas Ultraboost muito confortável para corrida longa. Amortecimento exce,POSITIVO: conforto,"• POSITIVO: Conforto excepcional e amortecimento de alta qualidade, ideal para c",0.0,222,159,381,2198
+sumarizacao,chain_of_thought,Cafeteira Nespresso Vertuo perfeita para café expresso em casa. Design elegante.,POSITIVO: qualidade do café,• POSITIVO: A Cafeteira Nespresso Vertuo entrega um café expresso de alta qualid,0.0,215,199,414,2564
+sumarizacao,chain_of_thought,Mochila Samsonite para notebook de 15. Material resistente e muitos compartiment,POSITIVO: resistência,• POSITIVO: Material resistente e múltiplos compartimentos que facilitam a organ,0.0,215,191,406,2120
+sumarizacao,chain_of_thought,Panela elétrica Mondial 5L boa para família. Cozinha bem o arroz. Mas a tampa tr,POSITIVO: funcionalidade,• **POSITIVO:** A panela elétrica Mondial 5 L tem boa capacidade para a família ,0.0,215,208,423,3293
+sumarizacao,role_prompting,Comprei o aspirador Philips PowerPro. A sucção é incrível e o filtro HEPA faz di,POSITIVO: sucção e filtro HEPA,• POSITIVO: Sucção potente e filtro HEPA que melhora a qualidade do ar para alér,0.0,268,121,389,1825
+sumarizacao,role_prompting,Tênis Adidas Ultraboost muito confortável para corrida longa. Amortecimento exce,POSITIVO: conforto,"• POSITIVO: Conforto e amortecimento excelentes, ideal para corridas longas.  
+•",0.0,259,102,361,3078
+sumarizacao,role_prompting,Cafeteira Nespresso Vertuo perfeita para café expresso em casa. Design elegante.,POSITIVO: qualidade do café,• POSITIVO: Cafeteira Nespresso Vertuo oferece café expresso de qualidade e poss,0.0,252,118,370,2013
+sumarizacao,role_prompting,Mochila Samsonite para notebook de 15. Material resistente e muitos compartiment,POSITIVO: resistência,• POSITIVO: Material resistente e múltiplos compartimentos que atendem bem às ne,0.0,252,110,362,1542
+sumarizacao,role_prompting,Panela elétrica Mondial 5L boa para família. Cozinha bem o arroz. Mas a tampa tr,POSITIVO: funcionalidade,"• POSITIVO: Cozinha bem o arroz e tem capacidade adequada para a família.  
+• NE",0.0,252,207,459,3300
